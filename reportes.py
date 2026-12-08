@@ -14,3 +14,8 @@ def exportar_csv(datos, nombre_archivo):
     """Exporta datos a archivo CSV"""
     print(f"Exportando a {nombre_archivo}")
     return True
+
+def exportar_pdf(datos, nombre_archivo):
+    """Exporta datos a archivo PDF"""
+    print(f"Exportando PDF a {nombre_archivo}")
+    return True
