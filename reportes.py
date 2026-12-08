@@ -1,8 +1,11 @@
 def generar_reporte_ventas(ventas):
     """Genera un reporte de ventas mensual"""
+    if not ventas:
+        return {'error': 'No hay datos de ventas'}
+    
     total = sum([v['monto'] for v in ventas])
     cantidad = len(ventas)
-    promedio = total / cantidad if cantidad > 0 else 0
+    promedio = total / cantidad
     
     return {
         'total': total,
