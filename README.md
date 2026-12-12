@@ -1,24 +1,34 @@
-# reservas-hotel-app
+# 🏨 Sistema de Gestión - Reservas Hotel
 
 Aplicación para la gestión y reserva de habitaciones de hotel, control de disponibilidad por fechas, administración de huéspedes y consulta de estados de reserva.
 
-## Características principales
+![GitHub repo size](https://img.shields.io/github/repo-size/RaiAndre/reservas-hotel-app?color=blue)
+![GitHub branch checks state](https://img.shields.io/github/actions/workflow/status/RaiAndre/reservas-hotel-app/ci.yml?branch=main)
 
-- **Búsqueda y disponibilidad:** Consulta de habitaciones disponibles según rango de fechas, capacidad y tipo de habitación.
-- **Gestión de reservas:** Creación, modificación, cancelación y consulta de reservas con validación de solapamiento de fechas.
-- **Administración de habitaciones:** Alta, edición, cambio de estado (disponible, ocupada, mantenimiento) y tarifas.
-- **Registro de huéspedes:** Almacenamiento y consulta de datos de contacto e historial de estancias.
+Módulo core para la administración, cálculo de métricas financieras y generación de reportes del sistema de reservas hoteleras.
 
-## Arquitectura y stack sugerido
+---
 
-> Ajusta esta sección según las tecnologías reales de tu repositorio.
+## 🚀 Características
+- **Módulo de Reportes:** Cálculo consolidado de ventas, promedios y exportaciones (`reportes.py`).
+- **Registro de Huéspedes:** Gestión de ingreso y validación de usuarios (`registro_usuario.py`).
+- **Control de Calidad:** Verificación de sintaxis automatizada mediante GitHub Actions.
 
-- **Frontend:** React / Next.js / TypeScript
-- **Backend:** Node.js (Express / NestJS) o Python (FastAPI / Django)
-- **Base de datos:** PostgreSQL / MySQL
-- **Pruebas:** Jest / Pytest / Postman o Cypress (según corresponda)
+---
 
-## Estructura del proyecto
+## 🛠️ Tecnologías utilizadas
+- **Lenguaje:** Python 3.10+
+- **VCS:** Git & GitHub
+- **Automatización:** GitHub Actions (CI)
+
+---
+
+## 💻 Instalación y Uso Local
+
+1. **Clonar el repositorio:**
+   ```bash
+   git clone https://github.com/RaiAndre/reservas-hotel-app.git
+   cd reservas-hotel-app
 
 ```text
 reservas-hotel-app/
