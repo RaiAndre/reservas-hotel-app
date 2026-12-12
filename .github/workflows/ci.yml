@@ -1,0 +1,26 @@
+
+name: CI Reservas Hotel
+
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Clonar código fuente
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Validar compilación de scripts
+        run: |
+          python -m py_compile reportes.py
+          echo "Compilación exitosa sin errores de sintaxis."
