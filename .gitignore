@@ -40,3 +40,7 @@ pnpm-debug.log*
 *.swo
 .DS_Store
 Thumbs.db
+
+# Cachés de Python y pytest
+__pycache__/
+.pytest_cache/
