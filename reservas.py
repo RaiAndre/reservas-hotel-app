@@ -7,6 +7,15 @@ def calcular_costo_reserva(precio_noche, fecha_entrada, fecha_salida):
     noches = (fecha_salida - fecha_entrada).days
     return precio_noche * noches
 
+    if precio_noche <= 0:
+        raise ValueError("El precio por noche debe ser mayor que cero.")
+
+    if fecha_salida <= fecha_entrada:
+        raise ValueError("La fecha de salida debe ser posterior a la fecha de entrada.")
+
+    noches = (fecha_salida - fecha_entrada).days
+    return precio_noche * noches
+
 
 def calcular_costo_reserva(precio_noche, fecha_entrada, fecha_salida):
     """
@@ -22,3 +31,5 @@ def calcular_costo_reserva(precio_noche, fecha_entrada, fecha_salida):
     """
     noches = (fecha_salida - fecha_entrada).days
     return precio_noche * noches
+
+    
