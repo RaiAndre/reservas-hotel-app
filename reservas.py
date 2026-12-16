@@ -1,4 +1,11 @@
 from datetime import date
+def calcular_costo_reserva(precio_noche, fecha_entrada, fecha_salida):
+    """..."""
+    if precio_noche <= 0:
+        raise ValueError("El precio por noche debe ser mayor que cero.")
+
+    noches = (fecha_salida - fecha_entrada).days
+    return precio_noche * noches
 
 
 def calcular_costo_reserva(precio_noche, fecha_entrada, fecha_salida):
